@@ -62,8 +62,8 @@ nav:
   - Get started: get-started.md
   - How do I…:
       - how-to/index.md
+      - Create a binding: how-to/create-a-binding.md
       - Make a remote control some lights: how-to/remote-controls-lights.md
-      - Bind two devices by hand: how-to/bind-by-hand.md
       - Replace a device: how-to/replace-a-device.md
       - Reset or re-pair a device without losing its setup: how-to/re-pair-a-device.md
       - Copy settings to another device: how-to/copy-settings.md
@@ -91,6 +91,7 @@ nav:
       - Settings backups: features/settings-backups.md
       - Firmware update servers: features/ota-servers.md
       - Groups tab: features/groups.md
+      - Advanced tab: features/advanced.md
       - Endpoints and supported commands: features/endpoints.md
       - Zigbee Capability Explorer: features/capability-explorer.md
       - Network tab (beta): features/network.md
@@ -99,6 +100,7 @@ nav:
   - Reference:
       - Card or integration?: reference/card-or-integration.md
       - Options: reference/options.md
+      - Scanning, the toolbar and ⚙ settings: reference/toolbar-and-settings.md
       - Limitations: reference/limitations.md
       - FAQ: reference/faq.md
       - Get help or suggest an idea: reference/help.md

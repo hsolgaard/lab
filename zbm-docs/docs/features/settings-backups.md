@@ -8,6 +8,11 @@ A device's side panel has a **Configuration** section that backs up everything Z
 - maker-specific settings its quirk defines, such as SONOFF's detached-relay mode and network LED;
 - with its groups and bindings, model and firmware.
 
+!!! info "Not the same as a Zigbee network backup"
+    Home Assistant and ZHA already back up your **Zigbee network**: the coordinator's keys and the list of paired devices, so you can move to a new coordinator without re-pairing everything. That backup holds nothing from inside each device.
+
+    A **device configuration backup** is the opposite: the settings stored on one device, such as power-on behaviour, detached-relay mode or its network LED, plus its groups and bindings. A factory reset or a re-pair wipes those, and the network backup can't bring them back. This puts back everything it was able to save; see [What isn't saved](#what-isnt-saved).
+
 **Back up now** saves one. Mains devices are also backed up automatically after a scan, once a week. The last 5 are kept, plus the first read after a device is paired again (its factory settings).
 
 ## What you can do with a backup

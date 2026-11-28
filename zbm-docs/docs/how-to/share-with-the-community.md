@@ -10,7 +10,9 @@ Nothing is ever sent automatically. Each contribution is a pre-filled GitHub iss
 2. Select **Check supported commands**. The card asks the device which commands its firmware actually supports. For a battery device, press a button just before starting and every few seconds until it finishes.
 3. Select **Share scan to community database**, review the issue and submit it.
 
-The side panel says whether a model is in the database yet.
+The side panel says whether a model is in the database yet. The Capability Explorer's **Explore my devices** also lists your devices that aren't, each with **Scan and share**.
+
+A very large scan may not fit in a pre-filled GitHub issue. Then **Copy JSON & open issue** copies it, so you can paste it into the issue that opens.
 
 ## Answer "How does it behave?"
 
@@ -18,6 +20,6 @@ A scan shows what a device says it can do, not whether it stays connected, what 
 
 It starts with what you use the device for, because a rocker wired to a light and the same rocker used as a remote get different questions. There's an optional 1 to 5 rating ("ignoring price, how good is it at what you use it for?") and room for a tip.
 
-Answers are kept per firmware and per use. Free text is reviewed before it's shown.
+Answers are kept per firmware and per use. Free text is reviewed before it's shown. If the model isn't in the database yet, you're asked to share its scan too (**Check and share capabilities…**), so your answers are tied to a scan anyone can check; your answers are kept while you do.
 
 You don't even need ZHA Bindings Manager: there's a [GitHub form](https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=device-answers.yml) with the same questions.

@@ -2,6 +2,8 @@
 
 **Settings → Devices & services → ZHA Bindings Manager → Configure.** Changes apply straight away; refresh any open browser tabs afterwards.
 
+![The integration's options, top and bottom](../assets/zbm/options.png)
+
 | Option | Default | What it does |
 |---|---|---|
 | Show the ZHA Bindings page in the sidebar | On | The card full-page, for administrators. |

@@ -4,7 +4,11 @@ Old bindings use up room in a device's binding table (often only 8 to 16 slots),
 
 ## Remove one binding
 
-On the **Bindings** tab select **Unbind** on its row, or click the line on the **Map** and choose **Unbind**. The card reads the device's table again to confirm it's gone. Wake a battery remote first by pressing a button.
+On the **Bindings** tab select **Unbind** on its row, or click the line on the **Map** and choose **Remove binding**. For a binding on a particular endpoint or cluster, the [Advanced tab](../features/advanced.md) has **Unbind** too. The card reads the device's table again to confirm it's gone. Wake a battery remote first by pressing a button.
+
+<figure markdown>
+![Remove binding, after clicking a line on the Map](../assets/zbm/binding-details.png){ width="560" }
+</figure>
 
 Unbinding in ZHA Bindings Manager is never reported as a [lost binding](../features/lost-bindings.md). If you remove one some other way, select **Removed on purpose** when it shows up as lost.
 
@@ -21,4 +25,6 @@ On the **Groups** tab, **Delete group…** first lists any bindings that still p
 
 ## Leftover rows
 
-A full **Scan bindings** forgets saved data for devices that are no longer in ZHA. Until then, each leftover row has a **Forget** button.
+A full **Scan bindings** forgets saved data for devices that are no longer in ZHA. Until then, each leftover row has a **Forget** button, and the banner above the Bindings table has **Forget all**. This only tidies the card's own saved data; nothing is sent to your devices.
+
+Search for a removed device and the banner offers the clean-up for just that one: forget its saved data, or unbind what still points to it.

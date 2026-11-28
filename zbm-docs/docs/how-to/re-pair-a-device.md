@@ -21,7 +21,7 @@ About 30 seconds after it rejoins, ZHA Bindings Manager notices it's back and re
 Select **Restore everything…**. In this order, it:
 
 1. adds it back to the groups it was in;
-2. shows its settings from the last backup before the removal, next to what it has now (its factory settings). Write them, or skip;
+2. shows its settings from the last backup before the removal, next to what it has now (its factory settings). Untick anything you don't want, then **Write … settings, then put bindings back**, or **Skip settings, put bindings back**. If everything already matches, or there's no backup, it's just **Put bindings back**;
 3. puts its bindings back, and reads them from the device to confirm.
 
 ![Settings compared with the backup](../assets/zbm/settings-restore.png)

@@ -5,7 +5,7 @@ The guided setup binds a remote or wall switch to the devices it should control,
 ## Steps
 
 1. Open the remote's side panel (click its name anywhere) and choose **Set up what this controls…**. You can also start from the Groups tab with **Add a remote…** or **New group for a remote…**.
-2. **Tick the devices** it should control. A device without the Groups cluster is marked *can't join groups*.
+2. **Tick the devices** it should control. For a multi-gang switch, first choose which **Button (endpoint)**. A device without the Groups cluster is marked *can't join groups*.
 3. **Choose how it controls them:**
     - **Directly**: a binding from the remote to each device. Best for one device, or for remotes that don't support group bindings.
     - **Through a group**: one binding to a ZHA group, and the devices join the group. Best for several devices: one message switches them all at once, and you can change the group later without touching the remote.
@@ -15,7 +15,7 @@ The guided setup binds a remote or wall switch to the devices it should control,
     ![Choosing the devices and how to control them](../assets/zbm/setup-choose.png)
 4. **Review and confirm.** It creates or reuses the group, binds the remote's On/Off, Level Control and Colour Control (leaving out any the devices can't use), then reads the remote's binding table to check they're there.
 
-    A battery remote is usually asleep: press one of its buttons when asked.
+    A battery remote is usually asleep: press one of its buttons when asked, then **Bind now**. While the card checks the remote's table, press a button again so it answers. If the devices already respond, **It already works: skip the check** goes straight to the test. If the remote didn't answer, **Check again**, or **It already works: test it**.
 
     ![Review: what other users found, and the clusters to bind](../assets/zbm/setup-review.png)
 
@@ -23,6 +23,8 @@ The guided setup binds a remote or wall switch to the devices it should control,
 5. **Test it.** Press the remote's buttons, and say whether **all**, **some** or **none** of the devices responded.
 
     ![The result, with Share result](../assets/zbm/setup-result.png)
+
+Want full control over endpoints and clusters instead? **Use the Advanced tab instead** at the first step takes you to the [Advanced tab](../features/advanced.md) with the remote filled in.
 
 ## If it didn't work
 

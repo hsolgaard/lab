@@ -20,6 +20,14 @@ ZHA Bindings Manager makes them visible and looks after them. It's a Home Assist
 
     [:octicons-arrow-right-24: Map](features/map.md) · [Bindings](features/bindings.md)
 
+-   **Create and remove bindings**
+
+    ---
+
+    Drag one device onto another, or let the guided setup bind a remote to its lights. Every change is checked on the device itself.
+
+    [:octicons-arrow-right-24: Create a binding](how-to/create-a-binding.md) · [Tidy up](how-to/remove-bindings.md)
+
 -   **Notice what breaks**
 
     ---
@@ -40,7 +48,7 @@ ZHA Bindings Manager makes them visible and looks after them. It's a Home Assist
 
     ---
 
-    Saves each device's settings, groups and bindings, and puts them all back after a reset or re-pair.
+    Saves each device's own settings, groups and bindings, and puts them back after a reset or re-pair. Not the same as a Zigbee network backup, which holds nothing from inside each device.
 
     [:octicons-arrow-right-24: Settings backups](features/settings-backups.md)
 
@@ -83,3 +91,5 @@ ZHA Bindings Manager makes them visible and looks after them. It's a Home Assist
 - [zha-toolkit](https://github.com/mdeweerd/zha-toolkit), which ZHA Bindings Manager uses to read and change binding tables
 
 It's free and open source (MIT licence), and in the default HACS store.
+
+This guide is kept up to date with the latest release, currently **1.13**. The version shown at the top right is the latest on GitHub.

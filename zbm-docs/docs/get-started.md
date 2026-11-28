@@ -17,7 +17,7 @@ You need Home Assistant 2024.7 or newer with **ZHA**, and [zha-toolkit](https://
 
 Open **ZHA Bindings** and select **Scan bindings**. It reads every device's binding table, one at a time. On a network of 60 devices that takes a minute or two.
 
-Battery-powered remotes and sensors are usually asleep and won't answer. That's normal: press a button on one to wake it, then use its own **Rescan**.
+Battery-powered remotes and sensors are usually asleep and won't answer. That's normal: press a button on one to wake it, then use its own **Rescan**. More in [Scanning, the toolbar and ⚙ settings](reference/toolbar-and-settings.md).
 
 ## 3. Find your way around
 
@@ -29,17 +29,22 @@ Battery-powered remotes and sensors are usually asleep and won't answer. That's 
 | **Devices** | Every device: when it was last scanned, how many bindings it has, where it gets firmware updates, and any other columns you choose. |
 | **Groups** | Your ZHA groups, their lights and the remotes bound to them. |
 | **Zigbee Capability Explorer** | What devices can really do, from the community database. |
-| **Advanced** | Raw bindings for unusual cases: any endpoint, any cluster. |
+| **Advanced** | One binding at a time, with any endpoint and cluster, to a device, group or the coordinator. |
 | **Network** *(beta)* | Link quality and routes. Appears when you turn on Experimental features. |
 
 Click any device's name, anywhere, to open its **side panel**. Most of what you can do to a device starts there. See [Device side panel](features/side-panel.md).
 
-## 4. Have a look at the options
+## 4. Make your first binding
+
+Drag a remote or switch onto a light on the **Map**, or open the remote's side panel and choose **Set up what this controls…**. See [Create a binding](how-to/create-a-binding.md).
+
+## 5. Have a look at the options
 
 **Settings → Devices & services → ZHA Bindings Manager → Configure** has a handful of switches, most of them on by default. See [Options](reference/options.md).
 
 ## What next?
 
+- [Create a binding](how-to/create-a-binding.md)
 - [Make a remote control some lights](how-to/remote-controls-lights.md)
 - [What a Binding Health finding means](problems/binding-health.md)
 - [Back up a device before you reset it](how-to/re-pair-a-device.md)

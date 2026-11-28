@@ -4,8 +4,8 @@ Step-by-step guides for the things people most often want to do.
 
 **Controlling things**
 
+- [Create a binding](create-a-binding.md): the three ways to bind one device to another, and what the result means.
 - [Make a remote control some lights](remote-controls-lights.md): the guided setup, directly or through a group, with a test at the end.
-- [Bind two devices by hand](bind-by-hand.md): drag one device onto another and choose exactly what's bound.
 - [Manage groups](manage-groups.md): change which lights are in a group, without touching the remotes.
 
 **Changing devices**

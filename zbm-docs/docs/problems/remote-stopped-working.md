@@ -1,6 +1,6 @@
 # A remote stopped working
 
-A remote or wall switch that used to control its lights and now doesn't has usually **lost its bindings**: it was reset, lost its binding table after a firmware update, or just dropped them, as some remotes do.
+A remote or wall switch that used to control its lights and now doesn't can have several causes. The first one to rule out, because it's quick to check and fix, is that it has **lost its bindings**: it was reset, lost its binding table after a firmware update, or dropped them. If its bindings are still there, the cause is something else, such as its commands not reaching the lights; see the end of this page.
 
 ## 1. Look for lost bindings
 

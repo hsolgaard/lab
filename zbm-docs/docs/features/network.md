@@ -16,7 +16,9 @@ Turn on **Experimental features** under the integration's **Configure**, and a *
 
 ## Route to the coordinator
 
-Choose a device, and the hops its messages take to Home Assistant are drawn in their link-quality colour, with the **weakest hop** named. In a remote's side panel, **Check route…** shows the likely path of each of its bindings.
+Choose a device, and the hops its messages take to Home Assistant are drawn in their link-quality colour, with the **weakest hop** named. **Clear** removes it. In a device's side panel, **Route to the coordinator…** does the same, with **Show on the Network tab**.
+
+In a remote's side panel, **Check route…** shows the likely path of each of its bindings, with a verdict, **Show on the Map** to draw it there (**Clear route** removes it), and **Scan network again** if the tables are old.
 
 ## Suggestions
 

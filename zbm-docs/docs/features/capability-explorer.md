@@ -7,4 +7,6 @@ The **Zigbee Capability Explorer** tab answers *what can this device actually do
 - **Compare firmware** shows what changed between two firmware versions of a model, command by command. If someone has seen a newer firmware than yours, it says so.
 - What owners answered about how a device behaves is shown alongside.
 
-Coverage is limited to devices someone has shared. No result means nobody has scanned it yet, not that it can't do something. Help by [sharing your devices](../how-to/share-with-the-community.md).
+Coverage is limited to devices someone has shared. No result means nobody has scanned it yet, not that it can't do something. Your own devices that aren't in the database yet are listed with **Scan and share**, and a search with no results offers **Contribute a scan**. See [Help the community database](../how-to/share-with-the-community.md).
+
+The database is fetched from GitHub by your browser, so this tab needs internet access. Results are cached for six hours; **⟳ Refresh** fetches them again now.
