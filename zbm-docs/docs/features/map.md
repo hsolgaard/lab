@@ -16,6 +16,8 @@ The **Map** shows every ZHA device and group, and the bindings between them:
 - **Drag a device onto another**, or onto a group, to create a binding. See [Bind two devices by hand](../how-to/bind-by-hand.md).
 - **Click a device** to open its [side panel](side-panel.md).
 
+Where names would overlap, the less important ones are hidden (a note under the Map says how many). Hover over a device to see its name, or zoom in and they come back.
+
 A small 🕹 badge means the device also switches something itself, such as a load wired to a relay, in addition to what its bindings show.
 
 ## Floor Plan
