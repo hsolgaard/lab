@@ -16,7 +16,7 @@ On the **Devices** tab, the **OTA server** column shows which device each one ge
 
 ![The OTA server column](../assets/zbm/devices.png)
 
-The orange notice above the table names any device that claims to be an update server. See [Firmware update servers](../features/ota-servers.md).
+The notice above the table says how many devices claim to be an update server; **Details** names them. See [Firmware update servers](../features/ota-servers.md).
 
 ## Fix it
 

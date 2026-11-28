@@ -26,7 +26,7 @@ Battery-powered remotes and sensors are usually asleep and won't answer. That's 
 | **Map** | Every device, group and binding as a diagram. Drag one device onto another to create a binding. |
 | **Floor Plan** | The same, on a picture of your house. |
 | **Bindings** | Every binding in a table, with **Binding Health** and any lost bindings at the top. |
-| **Devices** | Every device: when it was last scanned, how many bindings it has, and where it gets firmware updates. |
+| **Devices** | Every device: when it was last scanned, how many bindings it has, where it gets firmware updates, and any other columns you choose. |
 | **Groups** | Your ZHA groups, their lights and the remotes bound to them. |
 | **Zigbee Capability Explorer** | What devices can really do, from the community database. |
 | **Advanced** | Raw bindings for unusual cases: any endpoint, any cluster. |

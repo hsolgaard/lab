@@ -6,7 +6,7 @@ A tour of ZHA Bindings Manager, tab by tab.
 |---|---|
 | [Map and floor plan](map.md) | Every device, group and binding as a diagram or on your house plan. |
 | [Bindings and Binding Health](bindings.md) | Every binding in a table, checked and explained. |
-| [Devices tab](devices.md) | Every device: scans, bindings, firmware update server. |
+| [Devices tab](devices.md) | Every device, with the columns you choose: firmware, quirk, signal, last seen and more. |
 | [Device side panel](side-panel.md) | Everything about one device, and everything you can do to it. |
 | [Lost bindings](lost-bindings.md) | Notices bindings that disappear, and puts them back. |
 | [Settings backups](settings-backups.md) | Saves and restores each device's settings, groups and bindings. |

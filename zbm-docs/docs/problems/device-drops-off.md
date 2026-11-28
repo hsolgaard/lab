@@ -5,6 +5,10 @@ A device that goes unavailable, responds late or misses commands usually has a p
 !!! note "Needs Experimental features"
     The Network tab is in beta. Turn on **Experimental features** under the integration's **Configure**.
 
+## Check its signal
+
+On the **Devices** tab, add the **LQI**, **RSSI** and **Last seen** columns with **Columns…**, and sort by them. Devices with a low LQI, or that ZHA hasn't heard from in a while, are the ones to look at first. For battery devices, add **Parent** to see which router each one talks through.
+
 ## Look at its links
 
 1. Open the **Network** tab and select **Scan network**. It reads each router's neighbour and routing tables, one at a time.
