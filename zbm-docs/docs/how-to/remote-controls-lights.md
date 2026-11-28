@@ -1,0 +1,28 @@
+# Make a remote control some lights
+
+The guided setup binds a remote or wall switch to the devices it should control, checks the remote stored the bindings, and asks you to test it. It works for lights, plugs, blinds and curtains.
+
+## Steps
+
+1. Open the remote's side panel (click its name anywhere) and choose **Set up what this controls…**. You can also start from the Groups tab with **Add a remote…** or **New group for a remote…**.
+2. **Tick the devices** it should control. A device without the Groups cluster is marked *can't join groups*.
+3. **Choose how it controls them:**
+    - **Directly**: a binding from the remote to each device. Best for one device, or for remotes that don't support group bindings.
+    - **Through a group**: one binding to a ZHA group, and the devices join the group. Best for several devices: one message switches them all at once, and you can change the group later without touching the remote.
+
+    The card marks one as *suggested*, based on how many devices you chose and what other owners of the same remote reported.
+4. **Review and confirm.** It creates or reuses the group, binds the remote's On/Off, Level Control and Colour Control (leaving out any the devices can't use), then reads the remote's binding table to check they're there.
+
+    A battery remote is usually asleep: press one of its buttons when asked.
+5. **Test it.** Press the remote's buttons, and say whether **all**, **some** or **none** of the devices responded.
+
+## If it didn't work
+
+"Stored" isn't the same as "working". Some remotes store a binding and then never use it, for example remotes that only send to groups, or ignore groups.
+
+- **None responded:** the result offers **Remove what this set up**, which removes only the bindings this run added, checks they're gone, and can delete the group it created. Then try the other method: directly instead of a group, or the other way round.
+- **Some responded:** check the ones that didn't are powered and on the network. [A binding looks right but does nothing](../problems/binding-does-nothing.md) has more.
+
+## Share what you found
+
+At the end you can share the result with the community database: the remote's model and firmware, the method you used, and whether it worked. That's how the *suggested* method gets better for the next person. See [Help the community database](share-with-the-community.md).

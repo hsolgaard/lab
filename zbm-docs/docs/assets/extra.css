@@ -1,0 +1,18 @@
+/* Match lab.solgaard.uk (style.css) */
+:root, [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #2f6f62;
+  --md-primary-fg-color--light: #3f8a7a;
+  --md-primary-fg-color--dark: #24574d;
+  --md-accent-fg-color: #2f6f62;
+  --md-typeset-a-color: #2f6f62;
+  --md-default-bg-color: #fbfaf8;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #1f3330;
+  --md-accent-fg-color: #6cc3ad;
+  --md-typeset-a-color: #6cc3ad;
+  --md-default-bg-color: #141618;
+}
+body, input { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+.md-typeset img { border-radius: 6px; box-shadow: 0 1px 6px rgba(0,0,0,.15); }
+.md-typeset .grid.cards > ul > li { padding: .8rem; }
