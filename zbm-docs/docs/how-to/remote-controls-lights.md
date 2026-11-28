@@ -11,10 +11,18 @@ The guided setup binds a remote or wall switch to the devices it should control,
     - **Through a group**: one binding to a ZHA group, and the devices join the group. Best for several devices: one message switches them all at once, and you can change the group later without touching the remote.
 
     The card marks one as *suggested*, based on how many devices you chose and what other owners of the same remote reported.
+
+    ![Choosing the devices and how to control them](../assets/zbm/setup-choose.png)
 4. **Review and confirm.** It creates or reuses the group, binds the remote's On/Off, Level Control and Colour Control (leaving out any the devices can't use), then reads the remote's binding table to check they're there.
 
     A battery remote is usually asleep: press one of its buttons when asked.
+
+    ![Review: what other users found, and the clusters to bind](../assets/zbm/setup-review.png)
+
+    ![Wake a battery remote just before binding](../assets/zbm/setup-bind.png)
 5. **Test it.** Press the remote's buttons, and say whether **all**, **some** or **none** of the devices responded.
+
+    ![The result, with Share result](../assets/zbm/setup-result.png)
 
 ## If it didn't work
 

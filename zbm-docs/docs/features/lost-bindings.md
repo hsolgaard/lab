@@ -15,6 +15,8 @@ With the integration, **Watch for lost bindings** (on by default) watches for th
 
 At 03:17 every night it reads each watched device. Battery devices are asleep then, so they're checked at their next button press instead, at most once every 20 hours.
 
+![A lost binding in the table and the remote's side panel](../assets/zbm/lost-binding.png)
+
 ## Where it tells you
 
 - At the top of the **Bindings** tab, as red rows with **Put back** and **Removed on purpose**, and a banner with **Put all back** and **Check again**.

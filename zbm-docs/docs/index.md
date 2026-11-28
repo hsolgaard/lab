@@ -6,7 +6,7 @@ A direct Zigbee binding lets a switch or remote control a light without Home Ass
 
 ZHA Bindings Manager makes them visible and looks after them. It's a Home Assistant integration with its own **ZHA Bindings** page in the sidebar.
 
-![The Map: every device, group and binding](assets/zbm/map.png)
+![The Map: every device, group and binding on a real network of 43 devices](assets/zbm/map.png)
 
 ## What it does
 

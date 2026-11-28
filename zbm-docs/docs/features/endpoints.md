@@ -1,5 +1,7 @@
 # Endpoints and supported commands
 
+![Endpoints and clusters of a 3-gang switch](../assets/zbm/endpoints.png)
+
 Open a device's side panel, then **Show endpoints…**. The view is built from a live scan of the device:
 
 - each endpoint's input and output clusters;

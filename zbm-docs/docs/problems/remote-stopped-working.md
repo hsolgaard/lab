@@ -6,7 +6,7 @@ A remote or wall switch that used to control its lights and now doesn't has usua
 
 Open the **Bindings** tab. If ZHA Bindings Manager has noticed a binding go missing, it's at the top, in red, struck through, with when it was noticed.
 
-![A lost binding](../assets/zbm/bindings.png)
+![A lost binding in the table and the remote's side panel](../assets/zbm/lost-binding.png)
 
 Nothing there? The remote may not have been read since. Wake it (press a button) and select **Rescan** for it on the Devices tab, or select **Check again** on the banner.
 
