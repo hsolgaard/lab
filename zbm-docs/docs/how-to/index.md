@@ -21,5 +21,5 @@ Step-by-step guides for the things people most often want to do.
 
 **Knowing more**
 
-- [See which remote switched a light](which-remote.md) in the logbook.
+- [See which remote switched a light](which-remote.md) in Home Assistant's Activity.
 - [Help the community database](share-with-the-community.md): share a scan or answer a few questions about a device.

@@ -17,6 +17,11 @@ A device's side panel has a **Configuration** section that backs up everything Z
 
 ## What you can do with a backup
 
+<figure markdown>
+![The Configuration section of a device's side panel](../assets/zbm/configuration.png){ width="560" }
+</figure>
+
+
 - **View and restore…**: the saved settings next to what the device has now. The ones that differ are ticked; **Write** sends them and reads each one back. Each result says whether it was restored, refused by the device, or didn't stick.
 - **Apply to another device…**: copy settings to another device, of the same model or not. See [Copy settings to another device](../how-to/copy-settings.md).
 - **Export** and **Import…**: keep a backup as a file.

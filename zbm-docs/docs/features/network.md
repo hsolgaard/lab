@@ -26,7 +26,9 @@ Devices that hang on a single weak link, battery devices with a poor parent, rou
 
 ## Messages to Home Assistant
 
-How many messages each device sends a minute. A device flooding the network, or one using the coordinator's address, is flagged in red. See [The network is slow or flooded](../problems/network-flooded.md).
+How many messages each device sends a minute, now, over the last hour and usually, and which clusters they're mostly on. A device flooding the network, or one using the coordinator's address, is flagged in red. See [The network is slow or flooded](../problems/network-flooded.md).
+
+![Messages to Home Assistant: the busiest devices first](../assets/zbm/messages.png)
 
 ## Address conflicts
 

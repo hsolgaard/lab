@@ -16,6 +16,11 @@ Pair the new device with ZHA. The old one can still be there, or already be dead
     - or it can't do the job.
 
     Multi-gang devices get a choice of endpoint.
+
+    <figure markdown>
+    ![The Check step: the new device can do everything, with each binding to copy ticked](../assets/zbm/replace-check.png){ width="760" }
+    </figure>
+
 4. **Copy.** Bindings on other devices are pointed at the new one, its own bindings are recreated, and it joins the old device's groups. Each is read back to confirm. Battery devices that are asleep get theirs at their next button press.
 5. **Copy settings…** compares the old device's last [settings backup](../features/settings-backups.md) with the new device, and writes what you choose.
 6. **Clean up.** Remove the bindings still pointing at the old device, take it out of its groups, and optionally remove it from ZHA.

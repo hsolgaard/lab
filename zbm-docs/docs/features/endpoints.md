@@ -22,6 +22,14 @@ Each endpoint has its own **Check supported commands**; **Check all endpoints** 
 
 Some devices don't answer this question at all; an empty answer is reported as inconclusive, not as "supports nothing".
 
-**Compare My Device** compares your device's answer with what the community has seen for the same model and other firmware versions.
+## Is a firmware update worth it?
+
+Once a check has read your device's firmware version, the view compares it with the [community database](capability-explorer.md). If someone has scanned the same model on newer firmware, it shows your version, the newest one seen, and **New capabilities since your version**: the commands the newer firmware accepts that yours doesn't. If nothing was added, it says so (a newer version may still fix bugs). If you're on the newest version anyone has shared, it says that too.
+
+Home Assistant itself only tells you an update exists. This tells you what you'd gain from it.
+
+![A ZBMINIR2 on firmware 1.0.8: the community has seen 1.1.0, which adds group and identify commands](../assets/zbm/supported-commands.png)
+
+To compare any two firmware versions of a model, use **Compare firmware** in the [Capability Explorer](capability-explorer.md).
 
 Completed checks can be shared with **Share scan to community database** at the bottom of the view. For a scan too big for a pre-filled GitHub issue, **Copy JSON & open issue** copies it so you can paste it in. See [Help the community database](../how-to/share-with-the-community.md).

@@ -9,7 +9,7 @@ ZHA Bindings Manager comes in two forms that run the same card and share one ver
 | Sidebar page | Added automatically | Set up yourself, on a dashboard |
 | Lost bindings, settings backups, replace, update servers, Network tab | Yes | No |
 | Notices when a removed device leaves bindings behind | Yes | No |
-| Bindings on device pages, logbook entries | Yes | No |
+| Bindings on device pages, Activity entries | Yes | No |
 | After an update | Restart Home Assistant | Hard-refresh each browser |
 
 Choose the **integration** unless you'd rather not add one and are happy with the map, table and health check in a single browser.

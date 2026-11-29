@@ -28,6 +28,10 @@ At 03:17 every night it reads each watched device. Battery devices are asleep th
 
 Putting back binds them again and reads the device to check. A battery device that's asleep is queued and done at its next button press.
 
+<figure markdown>
+![The If it loses a binding setting in a device's side panel](../assets/zbm/lost-setting.png){ width="560" }
+</figure>
+
 Per device, in its side panel: **Off**, **Tell me** (the default) or **Put back automatically**. Automatic put-back is logged, and stops after 3 times in a day with a Repairs issue instead: something keeps removing them.
 
 ## Presses that don't reach the lights
