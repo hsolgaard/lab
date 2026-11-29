@@ -2,6 +2,9 @@
 
 ## The toolbar
 
+On the ZHA Bindings sidebar page, **Guide** at the top right opens this guide's page for the tab you're on, in a new browser tab. For the card on its own, the ⚙ panel's **About** has a link to the guide.
+
+
 | | |
 |---|---|
 | **Tabs** | Map, Floor Plan, Bindings, Devices, Groups, Zigbee Capability Explorer, Advanced, and Network (beta) when Experimental features are on. |
@@ -34,7 +37,7 @@ When it's done, a summary says how many devices answered. Battery devices that d
 
 **Storage.** Shows where data is saved, with **Use shared storage** or **Use this browser only** to switch. Switching to shared storage never overwrites data already shared: only what's missing is filled in from this browser.
 
-**About.** The card's version and the integration's, with a link to the changelog. If the two don't match, see [Card or integration?](card-or-integration.md).
+**About.** The card's version and the integration's, with links to this guide and the changelog. If the two don't match, see [Card or integration?](card-or-integration.md).
 
 ## Links to a device or a tab
 
