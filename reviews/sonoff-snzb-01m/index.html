@@ -36,6 +36,18 @@
     <a href="https://community.home-assistant.io/t/sonoff-snzb-01m-orb-4-in-1-smart-scene-button-hands-on-zha-review-direct-bindings-and-the-first-press-that-doesn-t-work/1034514">Home Assistant community forum</a>.
     Questions and comments are welcome there.</p>
 
+  <div class="update" id="update-2026-12-03">
+    <h2>Update, 3 December 2026: SONOFF is fixing it</h2>
+    <p>After I shared these findings, SONOFF confirmed on
+      <a href="https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097781">the Zigbee2MQTT discussion</a>
+      that they've started work on the firmware. The change will let each button use either <strong>Toggle</strong> or
+      <strong>On/Off</strong>, exactly the choice I asked for in <a href="#improve">What I'd improve</a>, and they plan to
+      submit the changes to both Zigbee2MQTT and ZHA so it works on both. There's no release date yet. I'll update this
+      review, and the Orb's entry in the Zigbee Capabilities Database, once I've tested the new firmware.</p>
+    <p>It's a good sign: SONOFF took a user's evidence seriously and committed to a fix within weeks. If it lands as
+      described, the main drawback in this review goes away.</p>
+  </div>
+
   <h2 id="tldr">TL;DR</h2>
   <p><strong>What I liked:</strong></p>
   <ul>
@@ -51,7 +63,7 @@
     nothing.</p>
   <p class="verdict"><strong>Verdict:</strong> 3/5. A very capable, great-value remote, held back by one firmware decision.
     A Toggle option would make it close to an easy recommendation for multi-way setups (4/5 if the toggle issue is
-    solved).</p>
+    solved). SONOFF is now working on exactly that: see the <a href="#update-2026-12-03">update</a> above.</p>
 
   <p>I've been living with three SONOFF SNZB-01M "Orb" remotes for a while: one in the lounge and two in bedrooms. They're
     all part of multi-way lighting setups, where the same lights are also controlled by other buttons, other switches and
@@ -324,8 +336,9 @@
     useful direct binding, at a price that's hard to argue with. If SONOFF adds a Toggle option, it would be a huge
     improvement for anyone who values direct binding.</p>
   <p>None of this changes my view of SONOFF as one of the best-value Zigbee brands around. The fix is small, SONOFF has
-    already shown with firmware 1.1.0 that it improves the Orb after launch, and I'll be sharing these findings with them,
-    asking for Toggle or, better still, a setting to choose between Toggle and On/Off.</p>
+    already shown with firmware 1.1.0 that it improves the Orb after launch. I shared these findings with them, asking for
+    Toggle or, better still, a setting to choose between Toggle and On/Off, and they've since committed to building that
+    setting.</p>
   <p>If you use the Orb with ZHA or Zigbee2MQTT, I'd be interested to compare notes, in the
     <a href="https://community.home-assistant.io/t/sonoff-snzb-01m-orb-4-in-1-smart-scene-button-hands-on-zha-review-direct-bindings-and-the-first-press-that-doesn-t-work/1034514">forum thread</a>
     or at <a href="mailto:lab@solgaard.uk">lab@solgaard.uk</a>.</p>
