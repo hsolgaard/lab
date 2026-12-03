@@ -28,7 +28,8 @@ Once a check has read your device's firmware version, the view compares it with 
 
 Home Assistant itself only tells you an update exists. This tells you what you'd gain from it.
 
-![A ZBMINIR2 on firmware 1.0.8: the community has seen 1.1.0, which adds group and identify commands](../assets/zbm/supported-commands.png)
+!!! note "Use 1.13.5 or later for this"
+    Before 1.13.5, this list could include commands your device already had: scans shared by older versions of the card recorded commands under different names, and the comparison matched them by name. It now matches them by number, so only real differences are listed.
 
 To compare any two firmware versions of a model, use **Compare firmware** in the [Capability Explorer](capability-explorer.md).
 

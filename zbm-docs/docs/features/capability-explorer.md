@@ -2,6 +2,8 @@
 
 The **Zigbee Capability Explorer** tab answers *what can this device actually do?*, using real scans and owners' answers from the [community database](https://zigbee.solgaard.uk) rather than the maker's claims.
 
+The database's own website also lists [known issues](https://zigbee.solgaard.uk/issues.html) by manufacturer, model and firmware, including which firmware fixed or broke each one, and explains [how to use the data](https://zigbee.solgaard.uk/about.html).
+
 - **Explore my devices** matches your own devices against the database. Each one has a **Community confidence** panel and **Good for** tags such as *Switch things on/off* or *Act as a remote*, so you don't need to know what a cluster is.
 - **Find a device** answers *which device should I buy for…?*, with quick searches for common needs (dimming, colour, motion, remotes) and full detail for experts.
 - **Compare firmware** shows what changed between two firmware versions of a model, command by command. If someone has seen a newer firmware than yours, it says so.
