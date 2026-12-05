@@ -1,8 +1,9 @@
 name: Publish site
 
 # The home page and reviews are plain HTML at the root of the repo, published as
-# they are. The ZHA Bindings Manager guide is built with MkDocs from zbm-docs/
-# into /zha-bindings-manager/.
+# they are. The guides are built with MkDocs from the same pages in guide/docs/:
+# ZHA Bindings Manager (guide/zbm.yml) into /zha-bindings-manager/ and Zigbee
+# Network Manager (guide/znm.yml) into /zigbee-network-manager/.
 
 on:
   push:
@@ -30,10 +31,12 @@ jobs:
       - name: Copy the hand-built pages
         run: |
           mkdir -p _site
-          rsync -a --exclude='.git' --exclude='.github' --exclude='zbm-docs' --exclude='_site' \
+          rsync -a --exclude='.git' --exclude='.github' --exclude='guide' --exclude='_site' \
             --exclude='requirements.txt' --exclude='README.md' ./ _site/
       - name: Build the ZHA Bindings Manager guide
-        run: mkdocs build --strict -f zbm-docs/mkdocs.yml -d "$GITHUB_WORKSPACE/_site/zha-bindings-manager"
+        run: mkdocs build --strict -f guide/zbm.yml -d "$GITHUB_WORKSPACE/_site/zha-bindings-manager"
+      - name: Build the Zigbee Network Manager guide
+        run: mkdocs build --strict -f guide/znm.yml -d "$GITHUB_WORKSPACE/_site/zigbee-network-manager"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

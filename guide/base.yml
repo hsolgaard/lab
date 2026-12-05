@@ -1,0 +1,59 @@
+# Shared by both guides: ZHA Bindings Manager (zbm.yml) and Zigbee Network
+# Manager (znm.yml) are built from the same pages in docs/. Words that differ
+# are variables ({{ product }}, {{ system }} …) and passages for one product
+# only are wrapped in {% if zha %} … {% endif %}, set per guide under extra:.
+edit_uri: ""
+copyright: "Part of <a href=\"https://lab.solgaard.uk/\">Solgaard Lab</a> · <a href=\"mailto:lab@solgaard.uk\">lab@solgaard.uk</a>"
+theme:
+  name: material
+  language: en
+  font: false
+  favicon: assets/favicon.svg
+  logo: assets/favicon.svg
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search
+  - macros:
+      on_undefined: strict
+
+extra_css:
+  - assets/extra.css
+

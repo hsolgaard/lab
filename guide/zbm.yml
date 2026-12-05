@@ -1,0 +1,71 @@
+INHERIT: base.yml
+site_name: ZHA Bindings Manager
+site_url: https://lab.solgaard.uk/zha-bindings-manager/
+site_description: See, check and manage direct Zigbee bindings in Home Assistant's ZHA
+repo_url: https://github.com/hsolgaard/zha-bindings-manager-integration
+repo_name: zha-bindings-manager-integration
+
+extra:
+  zha: true
+  product: ZHA Bindings Manager
+  system: ZHA
+  sidebar: ZHA Bindings
+  url_path: zha-bindings-manager
+  domain: zha_bindings_manager
+  card_type: zha-binding-map-card
+  integration_repo: https://github.com/hsolgaard/zha-bindings-manager-integration
+  card_repo: https://github.com/hsolgaard/zha-bindings-manager
+  forum: https://community.home-assistant.io/t/zha-bindings-manager-1-0-see-diagnose-and-manage-zigbee-direct-bindings-in-zha/1030616
+  other_product: Zigbee Network Manager
+  other_system: Zigbee2MQTT
+  other_guide: https://lab.solgaard.uk/zigbee-network-manager/
+
+nav:
+  - Overview: index.md
+  - Get started: get-started.md
+  - How do I…:
+      - how-to/index.md
+      - Create a binding: how-to/create-a-binding.md
+      - Make a remote control some lights: how-to/remote-controls-lights.md
+      - Replace a device: how-to/replace-a-device.md
+      - Reset or re-pair a device without losing its setup: how-to/re-pair-a-device.md
+      - Copy settings to another device: how-to/copy-settings.md
+      - Tidy up bindings I don't want: how-to/remove-bindings.md
+      - Manage groups: how-to/manage-groups.md
+      - Use my floor plan: how-to/floor-plan.md
+      - See which remote switched a light: how-to/which-remote.md
+      - Help the community database: how-to/share-with-the-community.md
+  - Something's wrong:
+      - problems/index.md
+      - A remote stopped working: problems/remote-stopped-working.md
+      - A light responds to the wrong switch: problems/wrong-switch.md
+      - A binding looks right but does nothing: problems/binding-does-nothing.md
+      - Firmware updates time out: problems/firmware-updates-time-out.md
+      - A device keeps dropping off: problems/device-drops-off.md
+      - The network is slow or flooded: problems/network-flooded.md
+      - What a Binding Health finding means: problems/binding-health.md
+  - Features:
+      - features/index.md
+      - Map and floor plan: features/map.md
+      - Bindings and Binding Health: features/bindings.md
+      - Devices tab: features/devices.md
+      - Device side panel: features/side-panel.md
+      - Lost bindings: features/lost-bindings.md
+      - Settings backups: features/settings-backups.md
+      - Firmware update servers: features/ota-servers.md
+      - Groups tab: features/groups.md
+      - Advanced tab: features/advanced.md
+      - Endpoints and supported commands: features/endpoints.md
+      - Zigbee Capability Explorer: features/capability-explorer.md
+      - Network tab (beta): features/network.md
+      - Bindings on device pages: features/device-pages.md
+      - Experimental and evidence features: features/experimental.md
+  - Reference:
+      - Card or integration?: reference/card-or-integration.md
+      - Options: reference/options.md
+      - Scanning, the toolbar and ⚙ settings: reference/toolbar-and-settings.md
+      - Limitations: reference/limitations.md
+      - FAQ: reference/faq.md
+      - Get help or suggest an idea: reference/help.md
+  - Zigbee Capabilities: https://zigbee.solgaard.uk
+  - Solgaard Lab: https://lab.solgaard.uk/
