@@ -90,6 +90,6 @@ ZHA Bindings Manager makes them visible and looks after them. It's a Home Assist
 - Home Assistant 2024.7 or newer, using **ZHA**
 - [zha-toolkit](https://github.com/mdeweerd/zha-toolkit), which ZHA Bindings Manager uses to read and change binding tables
 
-It's free and open source (MIT licence), and in the default HACS store.
+It's free and open source, and in the default HACS store. From 1.15 the card is under the GNU AGPL v3.0 and the integration under MIT.
 
-This guide is kept up to date with the latest release, currently **1.13**. The version shown at the top right is the latest on GitHub.
+This guide is kept up to date with the latest release, currently **1.15**. The version shown at the top right is the latest on GitHub.

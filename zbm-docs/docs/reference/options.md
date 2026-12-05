@@ -12,6 +12,7 @@
 | Notify when a removed device still has bindings pointing to it | On | A notification naming the devices still bound to it. |
 | Show bindings on each device's page | On | A [Bindings sensor and Rescan button](../features/device-pages.md) on device pages. |
 | Watch for lost bindings | On | See [Lost bindings](../features/lost-bindings.md). |
+| Also watch bindings to the coordinator | Off | Also tells you when a device's bindings to the coordinator go missing. See [Bindings to the coordinator](../features/lost-bindings.md#bindings-to-the-coordinator). |
 | Say in the logbook which remote switched a light | Off | See [See which remote switched a light](../how-to/which-remote.md). |
 | Record address changes and missed presses | On | See [Experimental and evidence features](../features/experimental.md#address-changes-and-missed-presses). |
 | Experimental features | Off | The [Network tab](../features/network.md), route checks and messages per device. |

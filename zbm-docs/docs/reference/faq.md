@@ -1,7 +1,7 @@
 # FAQ
 
 **Does it work with Zigbee2MQTT?**
-No, it's built on ZHA. The [community database](https://zigbee.solgaard.uk) is useful whatever you use.
+Not this one: it's built on ZHA. [Zigbee Network Manager](https://github.com/hsolgaard/zigbee-network-manager-integration) is the same tool for Zigbee2MQTT, built from the same code, and is in beta. The [community database](https://zigbee.solgaard.uk) is useful whatever you use.
 
 **Will scanning slow my network down?**
 A full scan reads each device once, a few at a time. On a network of about 60 devices it takes a minute or two. Avoid running it repeatedly. The Network tab's scan reads only routers, one at a time, and only when you ask.
@@ -22,4 +22,4 @@ Every device has those, so they're hidden by default. Untick **Hide coordinator 
 It depends on the device and its firmware, and makers rarely say. Search the [community database](https://zigbee.solgaard.uk), and share your own devices to help.
 
 **Is it free?**
-Yes, MIT licensed, and in the default HACS store.
+Yes. From 1.15 the card is under the GNU AGPL v3.0 (1.14 and earlier under MIT) and the integration under MIT. Both are in the default HACS store.

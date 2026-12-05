@@ -15,7 +15,12 @@ The **Advanced** tab creates and removes single bindings with full control: any 
 | **Target endpoint** | For a device: which part of it should receive them, such as one relay of a 2-channel module. |
 | **Cluster** | What kind of command: On/Off, Level Control (dimming), Colour Control, Window Covering and so on. |
 
-The **Cluster** list shows the clusters the chosen source endpoint can send (its output clusters), with their IDs. It also has:
+The **Cluster** list follows the target you pick. It's split in two:
+
+- **Commands it sends**: clusters the source endpoint sends (its output clusters) that the target can act on.
+- **Readings it reports**: clusters the source endpoint holds (its input clusters) and can report, such as On/Off state or Metering. These are what bindings to the coordinator usually carry.
+
+Each shows its ID. The list also has:
 
 - **zha-toolkit default**: leave it to zha-toolkit to bind its usual set of clusters.
 - **Custom cluster ID…**: type any cluster ID, such as `0x0402` or `1026`. This is an expert option for clusters the device doesn't list as outputs. A device may accept the bind and still never send anything. Bindings like this are hidden on the Map unless you tick **Show reporting-only bindings**.

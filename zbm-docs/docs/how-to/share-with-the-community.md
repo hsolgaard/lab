@@ -14,6 +14,8 @@ The side panel says whether a model is in the database yet. The Capability Explo
 
 A very large scan may not fit in a pre-filled GitHub issue. Then **Copy JSON & open issue** copies it, so you can paste it into the issue that opens.
 
+Know someone who'd like to help but doesn't need ZHA Bindings Manager? The [Zigbee Capabilities Scanner](https://github.com/hsolgaard/zigbee-capabilities-scanner) is a small card that only does this: check devices and share them. It works with ZHA or Zigbee2MQTT.
+
 ## Answer "How does it behave?"
 
 A scan shows what a device says it can do, not whether it stays connected, what a press really sends, how it behaves after a power cut, or how long its batteries last. Every device's side panel has **How does it behave? Help the next person**: a minute of questions with preset answers.

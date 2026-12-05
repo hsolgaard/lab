@@ -34,6 +34,14 @@ Putting back binds them again and reads the device to check. A battery device th
 
 Per device, in its side panel: **Off**, **Tell me** (the default) or **Put back automatically**. Automatic put-back is logged, and stops after 3 times in a day with a Repairs issue instead: something keeps removing them.
 
+## Bindings to the coordinator
+
+Most devices are bound to the coordinator: that's how their readings and presses reach Home Assistant. By default these aren't watched, because ZHA sets them up again itself when a device is paired or reconfigured, so they come and go for routine reasons.
+
+If one goes missing, though, Home Assistant stops getting that device's readings (a plug's energy, for example) and nothing tells you. To be told, switch on **Also watch bindings to the coordinator** under the integration's [options](../reference/options.md). Switching it off again forgets them, lost ones included.
+
+Putting a coordinator binding back restores the binding, but not always the device's reporting settings. If readings still don't arrive, reconfigure the device from its ZHA device page.
+
 ## Presses that don't reach the lights
 
 **Switch the lights from Home Assistant if a press doesn't reach them** (per remote, off by default): when the remote sends On, Off or Toggle and a light it's bound to directly hasn't changed within 2 seconds, Home Assistant switches it, logs it, and checks the remote's bindings straight away.
