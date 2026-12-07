@@ -6,6 +6,7 @@ edit_uri: ""
 copyright: "Part of <a href=\"https://lab.solgaard.uk/\">Solgaard Lab</a> · <a href=\"mailto:lab@solgaard.uk\">lab@solgaard.uk</a>"
 theme:
   name: material
+  custom_dir: overrides
   language: en
   font: false
   favicon: assets/favicon.svg
